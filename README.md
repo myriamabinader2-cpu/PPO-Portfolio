@@ -6,8 +6,13 @@ A Proximal Policy Optimization Framework with Turnover Constraints".
 ## Setup
 pip install stable-baselines3==2.9.2 torch numpy pandas scipy matplotlib
 
-Put the five price CSVs (AAPL, NVDA, SPY, GLD, BTC-USD) and DTB3.csv in the same folder as the script.
+The five price CSVs and DTB3.csv are already included. Keep them in the same folder as the script.
 DTB3 is the FRED 3-month T-bill series, used as the risk-free rate.
+
+## Data
+Daily price histories (Jan 2020 to Dec 2025) for AAPL, NVDA, SPY, GLD and BTC-USD were downloaded from Investing.com
+(BTC-USD: Bitfinex history). They are included here for replication only; the original data belong to their provider.
+Risk-free rate: FRED series DTB3 (3-month Treasury bill).
 
 ## Run
 Main results:
