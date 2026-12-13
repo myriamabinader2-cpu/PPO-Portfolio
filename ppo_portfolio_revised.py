@@ -97,11 +97,11 @@ for sub in ("figures", "tables"):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
 
 FILE_MAP = {
-    "AAPL":    "Apple Stock Price History (3).csv",
-    "NVDA":    "NVIDIA Stock Price History (2).csv",
-    "SPY":     "SPY ETF Stock Price History (3).csv",
-    "GLD":     "GLD ETF Stock Price History (2).csv",
-    "BTC-USD": "BTC_USD Bitfinex Historical Data (1).csv",
+    "AAPL":    "Apple Stock Price History.csv",
+    "NVDA":    "NVIDIA Stock Price History.csv",
+    "SPY":     "SPY ETF Stock Price History.csv",
+    "GLD":     "GLD ETF Stock Price History.csv",
+    "BTC-USD": "BTC_USD Bitfinex Historical Data.csv",
 }
 TICKERS = ["AAPL", "NVDA", "SPY", "GLD", "BTC-USD"]
 N = len(TICKERS)
