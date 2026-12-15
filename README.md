@@ -1,7 +1,6 @@
 # Attention-based PPO portfolio with turnover constraints
 
-Code for "Attention-Based Deep Reinforcement Learning for Portfolio Optimization:
-A Proximal Policy Optimization Framework with Turnover Constraints".
+Code for "Turnover Control Matters, Attention Does Not: Evidence from a Proximal Policy Optimization Framework"
 
 ## Setup
 pip install stable-baselines3==2.9.2 torch numpy pandas scipy matplotlib
@@ -34,4 +33,8 @@ python ppo_portfolio_revised.py --data-dir . --rf-csv DTB3.csv --bench-only --ou
 Quick smoke test (about 2 minutes, synthetic data):
 ```
 python ppo_portfolio_revised.py --synthetic --quick
+```
+Data-snooping (SPA) test:
+```
+python spa_test.py out_main/test_series.npz results_revised/bench_only_series.npz
 ```
